@@ -1,0 +1,26 @@
+[
+  {
+    "id": "r1",
+    "category": "Kitchen",
+    "title": "Modular Kitchen Retrofit",
+    "costEstimate": "\u20b950,000 - \u20b92,50,000",
+    "details": "Modular cabinets, laminate finish, replace old fixtures with energy efficient fittings.",
+    "image": "/assets/bg-section.jpg"
+  },
+  {
+    "id": "r2",
+    "category": "Bathroom",
+    "title": "Smart Bathroom Upgrade",
+    "costEstimate": "\u20b920,000 - \u20b980,000",
+    "details": "Install geyser with thermostatic control, replace tiles with anti-slip tiles, new mirror & lighting.",
+    "image": "/assets/bg-section.jpg"
+  },
+  {
+    "id": "r3",
+    "category": "Painting",
+    "title": "Premium Accent Wall",
+    "costEstimate": "\u20b95,000 - \u20b925,000",
+    "details": "Feature wall with textured paint or wallpaper to increase visual appeal.",
+    "image": "/assets/bg-section.jpg"
+  }
+]

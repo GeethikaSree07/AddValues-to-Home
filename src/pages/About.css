@@ -1,0 +1,28 @@
+.about-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.about-box {
+  background: white;
+  max-width: 700px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 12px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+.about-box h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.about-box ul {
+  margin-top: 15px;
+  line-height: 1.7rem;
+  padding-left: 15px;
+}

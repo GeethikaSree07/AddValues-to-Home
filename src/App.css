@@ -1,0 +1,10 @@
+body, html, #root { height: 100%; }
+.hero {
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding-bottom: 40px;
+}
+.hero .container { background: rgba(0,0,0,0.25); border-radius: 8px; }
+.card-img-top { transition: transform .25s ease; }
+.card:hover .card-img-top { transform: scale(1.03); }

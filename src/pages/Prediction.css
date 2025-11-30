@@ -1,0 +1,47 @@
+.predict-container {
+  min-height: 90vh;
+  background: #f8fbff;
+  padding: 60px;
+  text-align: center;
+}
+
+.predict-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 15px;
+}
+
+.predict-form input,
+.predict-form select {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  font-size: 16px;
+}
+
+.predict-form button {
+  padding: 12px;
+  font-size: 18px;
+  background: #4b5bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.predict-form button:hover {
+  background: #0d1aff;
+}
+
+.result-box {
+  margin-top: 25px;
+  font-size: 22px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 450px;
+  margin-inline: auto;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.25);
+}
